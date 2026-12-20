@@ -31,7 +31,7 @@ impl eframe::App for MakeMyTieRs {
             ui.add(
                 egui::Image::from_bytes(
                     "logo.png",
-                    include_bytes!("../../Ressources/MakeMyTieRs-Logo.png"),
+                    include_bytes!("../Ressources/MakeMyTieRs-Logo.png"),
                 )
                 .max_width(200.0),
             );
