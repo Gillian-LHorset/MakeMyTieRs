@@ -6,7 +6,17 @@
 
 MakeMyTieRs est une application de création de tier lists faite en Rust avec Egui.
 
-## Installation
+## Installation de rust
+
+Installez rust s'il ne l'est pas déjà.
+
+Vérifiez avec :
+
+```bash
+rustc -vV
+```
+
+**Windows** :
 
 ### 1. Installe MSYS2, qui fournit l'environnement MinGW :
 
@@ -50,6 +60,6 @@ Le host: de rustc doit afficher x86_64-pc-windows-gnu.
 ### 7. Teste avec ton projet :
 
 ```bash
-cd C:\Users\pq60soi\Desktop\MakeMyTieRs\MakeMyTieRs
+cd ./MakeMyTieRs
 cargo run
 ```
