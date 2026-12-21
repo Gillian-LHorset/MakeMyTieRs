@@ -1,6 +1,8 @@
+mod converter;
 mod structurs;
 
 fn main() -> eframe::Result {
+    converter::img_converter::create_test_asset();
     eframe::run_native(
         "MakeMyTieRs",
         eframe::NativeOptions::default(),
